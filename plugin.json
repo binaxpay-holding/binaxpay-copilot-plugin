@@ -1,0 +1,25 @@
+{
+  "name": "binaxpay",
+  "version": "1.0.0",
+  "description": "Connect a BinaxPay account to GitHub Copilot through hosted passwordless OAuth and manage a scoped Business registration draft.",
+  "author": {
+    "name": "BinaxPay",
+    "email": "support@binaxpay.com",
+    "url": "https://www.binaxpay.com/"
+  },
+  "homepage": "https://agents.binaxpay.com/",
+  "repository": "https://github.com/binaxpay-holding/binaxpay-copilot-plugin",
+  "keywords": [
+    "binaxpay",
+    "account",
+    "business-registration",
+    "identity",
+    "oauth",
+    "copilot"
+  ],
+  "category": "Finance",
+  "skills": [
+    "skills/"
+  ],
+  "mcpServers": "./.mcp.json"
+}

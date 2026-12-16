@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "binaxpay": {
+      "type": "http",
+      "url": "https://agents.binaxpay.com/mcp",
+      "oauthClientId": "binaxpay-github-copilot-agent-gateway",
+      "oauthPublicClient": true,
+      "oauthScopes": [
+        "registration.read",
+        "registration.write"
+      ],
+      "tools": [
+        "connect_binaxpay_account",
+        "business_registration_start",
+        "business_registration_read",
+        "business_registration_update",
+        "business_registration_status"
+      ]
+    }
+  }
+}
