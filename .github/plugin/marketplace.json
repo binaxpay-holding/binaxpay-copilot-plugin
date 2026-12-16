@@ -6,13 +6,13 @@
   },
   "metadata": {
     "description": "Official BinaxPay plugins for GitHub Copilot.",
-    "version": "1.0.0"
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "binaxpay",
       "description": "Connect a BinaxPay account to GitHub Copilot through hosted BinaxPay Identity OAuth.",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "author": {
         "name": "BinaxPay",
         "email": "support@binaxpay.com",
@@ -28,6 +28,7 @@
         "oauth",
         "copilot"
       ],
+      "license": "LicenseRef-BinaxPay-Proprietary",
       "source": "./"
     }
   ]

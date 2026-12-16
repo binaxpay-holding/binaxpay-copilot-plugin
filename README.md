@@ -54,8 +54,8 @@ is `https://agents.binaxpay.com/mcp`.
 
 ## Available tools
 
-The plugin limits Copilot to the five tools exposed to the public BinaxPay
-connector:
+The BinaxPay Gateway exposes only these five tools to the registered public
+GitHub Copilot client:
 
 | Tool | Purpose |
 | --- | --- |
@@ -71,8 +71,13 @@ recovery codes, TOTP codes, mailbox credentials, or tokens.
 ## Security and privacy
 
 - BinaxPay OAuth runs on hosted Identity with PKCE and an explicit consent page.
-- The plugin contains only a public OAuth client identifier. It contains no
-  client secret, mailbox credential, or API key.
+- GitHub Copilot completes the OAuth flow through BinaxPay's constrained
+  public-client registration metadata for the approved Copilot client. The
+  endpoint validates native client metadata, returns the pre-registered public
+  client ID, and never creates a database client or enables general dynamic
+  registration.
+- The plugin package contains no OAuth client secret, mailbox credential, API
+  key, password, OTP, or token.
 - Access and refresh tokens stay in GitHub Copilot's OAuth credential store and
   are never returned by BinaxPay MCP tools.
 - Tool access is limited to the connected user's own BinaxPay account and the
